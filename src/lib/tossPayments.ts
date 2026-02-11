@@ -15,14 +15,8 @@ export interface SimplePaymentParams {
 const DEFAULT_SUCCESS_PATH = "/payment/success";
 const DEFAULT_FAIL_PATH = "/payment/fail";
 
-const clientKey = import.meta.env.VITE_TOSS_CLIENT_KEY;
-
-if (!clientKey) {
-  console.warn(
-    "⚠️ 토스페이먼츠 클라이언트 키가 설정되지 않았습니다.\n" +
-    ".env 파일에 VITE_TOSS_CLIENT_KEY를 설정하세요."
-  );
-}
+// 토스페이먼츠 클라이언트 키 (하드코딩)
+const clientKey = "test_ck_KNbdOvk5rkWX19R4L5Knrn07xlzm";
 
 let tossPaymentsPromise: Promise<Awaited<ReturnType<typeof loadTossPayments>>> | null = null;
 

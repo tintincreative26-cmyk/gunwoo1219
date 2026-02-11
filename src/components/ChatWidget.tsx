@@ -28,18 +28,9 @@ const ChatWidget = () => {
   const scrollAreaRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  // OpenAI API Key 가져오기
-  const OPENAI_API_KEY = import.meta.env.VITE_OPENAI_API_KEY;
-
-  // 환경변수 확인 (개발 모드에서만 경고)
-  useEffect(() => {
-    if (import.meta.env.DEV && !OPENAI_API_KEY) {
-      console.warn(
-        "⚠️ OpenAI API 키가 설정되지 않았습니다.\n" +
-        ".env 파일에 VITE_OPENAI_API_KEY를 설정하면 채팅봇 기능을 사용할 수 있습니다."
-      );
-    }
-  }, []);
+  // OpenAI API Key (하드코딩)
+  // 실제 사용 시 여기에 OpenAI API Key를 입력하세요
+  const OPENAI_API_KEY = "";
 
   // 메시지 추가 시 스크롤을 맨 아래로
   useEffect(() => {
@@ -141,7 +132,7 @@ ${products.map((p) => `- ${p.name} (${p.price.toLocaleString()}원): ${p.descrip
       if (!OPENAI_API_KEY) {
         const errorMessage: Message = {
           id: (Date.now() + 1).toString(),
-          text: "OpenAI API 키가 설정되지 않았습니다. .env 파일에 VITE_OPENAI_API_KEY를 설정해주세요.",
+          text: "OpenAI API 키가 설정되지 않았습니다. ChatWidget.tsx 파일에서 OPENAI_API_KEY를 설정해주세요.",
           sender: "bot",
           timestamp: new Date(),
         };

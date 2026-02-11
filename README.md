@@ -72,39 +72,6 @@ To connect a domain, navigate to Project > Settings > Domains and click Connect 
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
 
-## 환경 변수 설정
-
-이 프로젝트는 여러 외부 서비스를 사용하므로 환경 변수 설정이 필요합니다.
-
-### 1. `.env` 파일 생성
-
-프로젝트 루트 디렉토리에 `.env` 파일을 생성하세요. `.env.example` 파일을 참고하여 다음 환경 변수들을 설정합니다:
-
-```env
-# Supabase 설정
-VITE_SUPABASE_URL=https://vokdtihuzdbcgylftrar.supabase.co
-VITE_SUPABASE_ANON_KEY=your-supabase-anon-key
-
-# 토스페이먼츠 설정
-VITE_TOSS_CLIENT_KEY=your-toss-client-key
-
-# OpenAI 설정 (채팅봇)
-VITE_OPENAI_API_KEY=your-openai-api-key
-```
-
-### 2. 환경 변수 설명
-
-- **VITE_SUPABASE_URL**: Supabase 프로젝트 URL
-- **VITE_SUPABASE_ANON_KEY**: Supabase Anon (Public) Key
-- **VITE_TOSS_CLIENT_KEY**: 토스페이먼츠 클라이언트 키
-- **VITE_OPENAI_API_KEY**: OpenAI API 키 (채팅봇 기능용)
-
-### 3. 중요 사항
-
-- `.env` 파일은 Git에 커밋되지 않습니다 (`.gitignore`에 포함됨)
-- 실제 API 키는 절대 공개 저장소에 커밋하지 마세요
-- 로컬 개발 시 `npm run dev`를 실행하기 전에 `.env` 파일이 루트에 존재해야 합니다
-
 ## Supabase DB 연동 가이드
 
 이 프로젝트는 Supabase를 사용해 결제 내역을 저장합니다. 아래 순서대로 설정하세요.

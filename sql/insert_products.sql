@@ -29,3 +29,4 @@ ON CONFLICT (product_id) DO UPDATE SET
   ingredients = EXCLUDED.ingredients,
   updated_at = now();
 
+

@@ -14,19 +14,20 @@ const ProductGrid = () => {
   }, [activeCategory]);
 
   return (
-    <section id="menu" className="py-20 bg-gradient-warm">
-      <div className="container mx-auto px-4">
+    <section id="menu" className="py-24 bg-gradient-to-b from-white via-emerald-50/20 to-white">
+      <div className="container mx-auto px-6">
         {/* Section Header */}
-        <div className="text-center mb-12 animate-fade-in-up">
-          <span className="inline-block px-4 py-1.5 bg-primary/10 rounded-full text-primary font-medium text-sm mb-4">
-            MENU
+        <div className="text-center mb-16 animate-fade-in-up">
+          <span className="inline-flex items-center gap-2 px-5 py-2 bg-primary/5 border border-primary/20 rounded-full text-primary font-light text-xs tracking-[0.2em] uppercase mb-6">
+            Premium Menu
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            도윤이네 <span className="text-primary">시그니처 피자</span>
+          <h2 className="text-4xl md:text-5xl font-light text-foreground mb-6 tracking-tight">
+            지훈이의 <span className="text-primary font-normal">시그니처 피자</span>
           </h2>
-          <p className="text-muted-foreground max-w-xl mx-auto">
-            매일 아침 갓 반죽한 도우와 신선한 재료로 만든 
-            도윤이네 피자를 만나보세요.
+          <p className="text-muted-foreground max-w-xl mx-auto font-light text-lg leading-relaxed">
+            최고급 재료와 정교한 레시피로 완성된
+            <br />
+            지훈이의 프리미엄 피자를 만나보세요.
           </p>
         </div>
 

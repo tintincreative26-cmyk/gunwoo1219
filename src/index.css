@@ -8,50 +8,50 @@
 
 @layer base {
   :root {
-    /* Warm cream background */
-    --background: 40 33% 97%;
-    --foreground: 25 30% 15%;
+    /* Premium background with emerald tint */
+    --background: 160 20% 98%;
+    --foreground: 160 30% 10%;
 
-    /* Card surfaces */
-    --card: 40 30% 99%;
-    --card-foreground: 25 30% 15%;
+    /* Card surfaces - Premium white with emerald accent */
+    --card: 0 0% 100%;
+    --card-foreground: 160 30% 10%;
 
-    --popover: 40 30% 99%;
-    --popover-foreground: 25 30% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 30% 10%;
 
-    /* Primary: Terracotta orange */
-    --primary: 18 76% 50%;
-    --primary-foreground: 40 33% 98%;
+    /* Primary: Elegant emerald green */
+    --primary: 160 84% 39%;
+    --primary-foreground: 0 0% 100%;
 
-    /* Secondary: Warm brown */
-    --secondary: 30 25% 92%;
-    --secondary-foreground: 25 30% 20%;
+    /* Secondary: Soft emerald tint */
+    --secondary: 160 15% 96%;
+    --secondary-foreground: 160 30% 20%;
 
-    /* Muted: Soft beige */
-    --muted: 35 20% 93%;
-    --muted-foreground: 25 15% 45%;
+    /* Muted: Refined emerald-gray */
+    --muted: 160 10% 95%;
+    --muted-foreground: 160 10% 45%;
 
-    /* Accent: Deep olive green */
-    --accent: 85 35% 35%;
-    --accent-foreground: 40 33% 98%;
+    /* Accent: Deep emerald */
+    --accent: 160 70% 35%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 40 33% 98%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 35 25% 88%;
-    --input: 35 25% 88%;
-    --ring: 18 76% 50%;
+    --border: 160 15% 88%;
+    --input: 160 15% 88%;
+    --ring: 160 84% 39%;
 
-    --radius: 0.75rem;
+    --radius: 1rem;
 
-    /* Custom design tokens */
-    --warm-shadow: 0 4px 20px -4px hsl(25 30% 20% / 0.1);
-    --warm-shadow-lg: 0 10px 40px -8px hsl(25 30% 20% / 0.15);
-    --warm-shadow-hover: 0 8px 30px -6px hsl(18 76% 50% / 0.25);
+    /* Premium design tokens with emerald */
+    --warm-shadow: 0 2px 20px -4px hsl(160 30% 10% / 0.08);
+    --warm-shadow-lg: 0 8px 40px -8px hsl(160 30% 10% / 0.12);
+    --warm-shadow-hover: 0 12px 50px -10px hsl(160 84% 39% / 0.25);
     
-    --gradient-warm: linear-gradient(135deg, hsl(40 33% 97%) 0%, hsl(35 30% 94%) 100%);
-    --gradient-hero: linear-gradient(180deg, hsl(40 33% 97%) 0%, hsl(35 35% 92%) 100%);
-    --gradient-card: linear-gradient(180deg, hsl(40 30% 99%) 0%, hsl(38 28% 96%) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(160 20% 98%) 0%, hsl(160 15% 96%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(160 20% 98%) 0%, hsl(160 25% 94%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(160 10% 98%) 100%);
 
     --sidebar-background: 40 30% 98%;
     --sidebar-foreground: 25 30% 20%;

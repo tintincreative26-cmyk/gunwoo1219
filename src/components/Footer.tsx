@@ -2,20 +2,20 @@ import { MapPin, Phone, Clock, Instagram, MessageCircle } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-card border-t border-border">
-      <div className="container mx-auto px-4 py-12">
+    <footer className="bg-gradient-to-b from-white to-emerald-50/20 border-t border-emerald-100/50">
+      <div className="container mx-auto px-6 py-16">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="text-xl font-bold text-foreground mb-4">
-              <span className="text-primary">도윤이의</span> 피자가게 ♥
+            <h3 className="text-2xl font-light text-foreground mb-6 tracking-tight">
+              <span className="text-primary font-normal">지훈이의</span> 피자가게 <span className="text-primary">✦</span>
             </h3>
-            <p className="text-muted-foreground text-sm leading-relaxed">
-              매일 아침 정성껏 반죽하고,
+            <p className="text-muted-foreground text-sm leading-relaxed font-light">
+              최고급 재료와 정교한 레시피로
               <br />
-              신선한 재료로 만드는 정직한 피자.
+              완성된 프리미엄 아트산 피자.
               <br />
-              도윤이네 피자를 맛보세요!
+              지훈이의 피자를 경험하세요.
             </p>
           </div>
 
@@ -60,7 +60,7 @@ const Footer = () => {
 
         {/* Bottom */}
         <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p>© 2024 도윤이의 피자가게. All rights reserved.</p>
+          <p className="font-light">© 2024 지훈이의 피자가게. All rights reserved.</p>
         </div>
       </div>
     </footer>

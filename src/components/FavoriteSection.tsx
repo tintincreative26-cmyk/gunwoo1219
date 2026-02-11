@@ -14,7 +14,7 @@ const FavoriteSection = () => {
   const favoriteProducts = products.filter((product) => favorites.includes(product.id));
 
   return (
-    <section className="py-12 bg-secondary/20 border-y border-border/60">
+    <section className="py-12 bg-gradient-to-r from-emerald-50/30 via-emerald-50/20 to-emerald-50/30 border-y border-emerald-100/40">
       <div className="container mx-auto px-4 space-y-6">
         <header className="flex flex-col gap-2">
           <p className="text-sm font-medium text-primary">나만의 즐겨찾기</p>

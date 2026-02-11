@@ -56,45 +56,45 @@ const ProductCard = ({ product, index }: ProductCardProps) => {
 
   return (
     <article
-      className={`group relative bg-card rounded-2xl overflow-hidden shadow-warm hover:shadow-warm-hover transition-all duration-500 hover:-translate-y-2 animate-fade-in-up opacity-0 stagger-${(index % 6) + 1}`}
+      className={`group relative bg-white rounded-[1.5rem] overflow-hidden shadow-lg hover:shadow-2xl border border-border/50 transition-all duration-700 hover:-translate-y-1 animate-fade-in-up opacity-0 stagger-${(index % 6) + 1}`}
       onClick={handleNavigateDetail}
       onKeyDown={handleKeyDown}
       role="button"
       tabIndex={0}
     >
-      {/* Image Container */}
+      {/* Image Container - Premium */}
       <div className="relative aspect-[4/3] overflow-hidden">
         <img
           src={product.image_url_main}
           alt={`${product.name} - ${product.description}`}
-          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
         
-        {/* Category Badge */}
-        <span className="absolute top-4 left-4 px-3 py-1 bg-card/90 backdrop-blur-sm rounded-full text-xs font-medium text-foreground">
+        {/* Category Badge - Premium */}
+        <span className="absolute top-5 left-5 px-4 py-1.5 bg-white/95 backdrop-blur-md rounded-full text-xs font-light tracking-wide text-foreground border border-border/30">
           {product.category}
         </span>
 
-        {/* Wishlist Button */}
+        {/* Wishlist Button - Premium */}
         <button
           type="button"
           onClick={handleFavoriteClick}
           aria-pressed={favoriteActive}
-          className={`absolute top-4 right-4 p-2 rounded-full transition-all duration-300 ${
+          className={`absolute top-5 right-5 p-2.5 rounded-full transition-all duration-300 ${
             favoriteActive
-              ? "bg-primary text-primary-foreground shadow-warm"
-              : "bg-card/90 backdrop-blur-sm text-foreground/80 hover:bg-primary hover:text-primary-foreground"
+              ? "bg-primary text-foreground shadow-xl"
+              : "bg-white/95 backdrop-blur-md text-foreground/70 hover:bg-primary hover:text-foreground border border-border/30"
           }`}
         >
           <Heart className={`h-4 w-4 ${favoriteActive ? "fill-current" : ""}`} />
         </button>
 
-        {/* Quick Add Button */}
-        <div className="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-4 group-hover:translate-y-0">
+        {/* Quick Add Button - Premium */}
+        <div className="absolute bottom-5 left-5 right-5 opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-6 group-hover:translate-y-0">
           <Button
-            variant="hero"
-            className="w-full"
+            variant="default"
+            className="w-full rounded-full bg-primary hover:bg-primary/90 text-foreground font-light tracking-wide shadow-xl"
             size="default"
             onClick={(event) => {
               event.preventDefault();
@@ -112,25 +112,25 @@ const ProductCard = ({ product, index }: ProductCardProps) => {
         </div>
       </div>
 
-      {/* Content */}
-      <div className="p-5">
-        <div className="flex items-start justify-between gap-2 mb-2">
-          <h3 className="text-lg font-bold text-foreground group-hover:text-primary transition-colors">
+      {/* Content - Premium */}
+      <div className="p-6">
+        <div className="flex items-start justify-between gap-3 mb-3">
+          <h3 className="text-xl font-light text-foreground group-hover:text-primary transition-colors tracking-tight">
             {product.name}
           </h3>
-          <span className="px-2 py-0.5 bg-accent/10 text-accent text-xs font-medium rounded">
+          <span className="px-3 py-1 bg-accent/5 text-accent text-xs font-light rounded-full border border-accent/20">
             {product.concept}
           </span>
         </div>
-        <p className="text-sm text-muted-foreground mb-3 line-clamp-2">
+        <p className="text-sm text-muted-foreground mb-4 line-clamp-2 font-light leading-relaxed">
           {product.description}
         </p>
-        <div className="flex items-center justify-between">
-          <p className="text-xl font-bold text-primary">
+        <div className="flex items-center justify-between pt-2 border-t border-border/30">
+          <p className="text-2xl font-light text-primary tracking-tight">
             {formatPrice(product.price)}
-            <span className="text-sm font-normal text-muted-foreground">원</span>
+            <span className="text-sm font-light text-muted-foreground ml-1">원</span>
           </p>
-          <p className="text-xs text-muted-foreground">
+          <p className="text-xs text-muted-foreground font-light">
             {product.marketing_point}
           </p>
         </div>

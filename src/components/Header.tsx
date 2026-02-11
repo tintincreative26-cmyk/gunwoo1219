@@ -59,34 +59,39 @@ const Header = () => {
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-card/95 backdrop-blur-md border-b border-border shadow-warm">
-      <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-        {/* Logo */}
-        <a href="/" className="flex items-center gap-2 group">
-          <span className="text-2xl font-bold text-primary transition-transform group-hover:scale-105">
-            도윤이의
-          </span>
-          <span className="text-2xl font-bold text-foreground">
+    <header className="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-xl border-b border-emerald-100/50 shadow-sm">
+      <div className="container mx-auto px-6 h-20 flex items-center justify-between">
+        {/* Logo - Premium Design */}
+        <a href="/" className="flex items-center gap-3 group">
+          <div className="relative">
+            <span className="text-3xl font-light tracking-tight text-foreground group-hover:text-primary transition-colors duration-300">
+              지훈이의
+            </span>
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+          </div>
+          <span className="text-3xl font-light tracking-tight text-foreground">
             피자가게
           </span>
-          <span className="text-primary text-xl">♥</span>
+          <span className="text-primary text-2xl font-light">✦</span>
         </a>
 
-        {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
+        {/* Desktop Navigation - Elegant */}
+        <nav className="hidden md:flex items-center gap-10">
           <a
             href="#menu"
             onClick={handleMenuScroll}
-            className="text-foreground/80 hover:text-primary font-medium transition-colors"
+            className="text-foreground/70 hover:text-primary font-light text-sm tracking-wide transition-all duration-300 relative group"
           >
-            메뉴
+            MENU
+            <span className="absolute -bottom-1 left-0 w-0 h-px bg-primary group-hover:w-full transition-all duration-300"></span>
           </a>
           <a
             href="/events"
             onClick={handleEventNavigate}
-            className="text-foreground/80 hover:text-primary font-medium transition-colors"
+            className="text-foreground/70 hover:text-primary font-light text-sm tracking-wide transition-all duration-300 relative group"
           >
-            이벤트
+            EVENTS
+            <span className="absolute -bottom-1 left-0 w-0 h-px bg-primary group-hover:w-full transition-all duration-300"></span>
           </a>
         </nav>
 

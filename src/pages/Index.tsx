@@ -21,7 +21,7 @@ const Index = () => {
   }, [location, navigate]);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-gradient-to-b from-emerald-50/10 via-background to-emerald-50/10">
       <Header />
       <main>
         <HeroSection />

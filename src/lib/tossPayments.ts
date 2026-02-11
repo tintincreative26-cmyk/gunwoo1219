@@ -59,7 +59,7 @@ export const requestSimplePayment = async ({
     amount: normalizedAmount,
     orderId: orderId || generateOrderId(),
     orderName,
-    customerName: customerName || "도윤이의 피자 고객",
+    customerName: customerName || "지훈이의 피자 고객",
     successUrl: resolvedSuccessUrl,
     failUrl: resolvedFailUrl,
   });
